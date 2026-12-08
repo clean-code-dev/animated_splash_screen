@@ -1,19 +1,34 @@
-## [1.3.0] - Add feature
-* Added possibility to pass a route instead of a widget.
+## 2.0.0
 
-## [1.2.0] - Update Dependencies
+- **Breaking:** require Dart 3.12+.
+- **Breaking:** use Flutter's standalone `material_ui` package instead of the
+  deprecated in-framework Material library.
+- Upgrade `page_transition` and replace the obsolete `pedantic` lint package
+  with `flutter_lints`.
+- Prevent navigation after the splash widget is disposed, and honor
+  `disableNavigation` for asynchronous destination constructors.
+- Document the public API and refresh the usage examples.
 
-## [1.0.1+2] - Fix
-* Fix "Pass static analysis" issues
+## 1.3.0
 
-## [1.0.1] - Add features
-* Editable icon splash size;
-* Editable duration of animation;
+- Added support for passing a named route instead of a widget.
 
-## [1.0.0+1] - Fix Bugs
+## 1.2.0
 
-* Fix error in dispose method.
+- Updated dependencies.
 
-## [1.0.0] - TODO: Add release date.
+## 1.0.1+2
 
-* TODO: Describe initial release.
+- Fixed static analysis issues.
+
+## 1.0.1
+
+- Added configurable splash icon size and animation duration.
+
+## 1.0.0+1
+
+- Fixed disposal behavior.
+
+## 1.0.0
+
+- Initial release.
